@@ -1,0 +1,11 @@
+{
+  "name": "context-clip",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Browser extension: copy any web page or selection as clean Markdown with a token estimate.",
+  "license": "MIT",
+  "scripts": {
+    "test": "node --test tests/md.test.js",
+    "check": "node scripts/check-manifest.js"
+  }
+}

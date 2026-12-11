@@ -1,0 +1,38 @@
+{
+  "manifest_version": 3,
+  "name": "Context Clip",
+  "version": "0.1.0",
+  "description": "Copy any web page, or your selection, as clean Markdown with a word and token count. Nothing leaves your browser.",
+  "action": {
+    "default_title": "Context Clip",
+    "default_popup": "popup.html",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    }
+  },
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "permissions": [
+    "activeTab",
+    "scripting"
+  ],
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "context-clip@gitwithkamran.github.io",
+      "strict_min_version": "115.0",
+      "data_collection_permissions": {
+        "required": [
+          "none"
+        ]
+      }
+    },
+    "gecko_android": {
+      "strict_min_version": "120.0"
+    }
+  }
+}

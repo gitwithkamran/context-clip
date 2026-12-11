@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Context Clip</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <h1>Context Clip</h1>
+  <p class="hint">Copies the page as Markdown. Select text first to copy only that part.</p>
+  <button id="copy" type="button">Copy as Markdown</button>
+  <p id="status" role="status" aria-live="polite"></p>
+  <dl id="stats" hidden>
+    <div><dt>Words</dt><dd id="words"></dd></div>
+    <div><dt>Characters</dt><dd id="characters"></dd></div>
+    <div><dt>Tokens (estimate)</dt><dd id="tokens"></dd></div>
+  </dl>
+  <script src="popup.js"></script>
+</body>
+</html>
