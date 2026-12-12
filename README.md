@@ -19,6 +19,10 @@ Example output:
 
 Source: https://example.com/post
 
+## Video
+
+A 6-minute walkthrough with a real demo: https://www.youtube.com/watch?v=Pt5Kj7KVrl8 (Explained by Kamran, public from 12 Dec 2026, 19:00 CET).
+
 ## Steps
 
 1. Stage files
